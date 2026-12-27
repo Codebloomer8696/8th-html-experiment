@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Student Profile Cards</title>
+
+    <style>
+        /* Body Styling */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background: #f9f9f9;
+        }
+
+        /* Heading */
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        /* Flexbox Container */
+        .container {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        /* Student Profile Card */
+        .card {
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            width: 220px;
+            text-align: center;
+            padding: 16px;
+        }
+
+        /* Avatar */
+        .avatar {
+            width: 70px;
+            height: 70px;
+            background: #007bff;
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 20px;
+            margin: 0 auto 12px;
+        }
+
+        /* Student Name */
+        .name {
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        /* Student Details */
+        .detail {
+            font-size: 14px;
+            color: #555;
+            margin: 2px 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            .container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body><fieldset>
+    <h2>Student Profile Cards</h2>
+
+    <main class="container">
+
+        <!-- First Student Card -->
+        <div class="card">
+            <div class="avatar">JK</div>
+            <div class="name">Jeet Kumar</div>
+            <div class="detail">B.Tech - CSE</div>
+            <div class="detail">Roll No: 21CS1007</div>
+            <div class="detail">1st Year</div>
+        </div>
+
+        <!-- Second Student Card -->
+        <div class="card">
+            <div class="avatar">AR</div>
+            <div class="name">Asha Rani</div>
+            <div class="detail">B.Tech - IT</div>
+            <div class="detail">Roll No: 21IT1012</div>
+            <div class="detail">1st Year</div>
+        </div>
+
+        <!-- Third Student Card -->
+        <div class="card">
+            <div class="avatar">RK</div>
+            <div class="name">Rohit Kumar</div>
+            <div class="detail">B.Tech - ECE</div>
+            <div class="detail">Roll No: 21EC1009</div>
+            <div class="detail">1st Year</div>
+        </div>
+
+    </main>
+    </fieldset>
+    <br><br>
+    <hr>
+    <b><p>Outcomes:</p></b>
+        <ul>
+            <li>
+                By changing flex-direction, cards can be aligned
+                in a <b>row</b> or <b>column</b>
+            </li>
+
+            <li>
+                Using justify-content and align-items, we can
+                change the alignment of cards across the page.
+            </li>
+
+            <li>
+                Successfully created a <b>Student Profile Card layout</b>
+                using <b>Flexbox</b>.
+            </li>
+        </ul>
+
+        <hr>
+
+    </div>
+
+    <table border="1">
+    <tr>
+        <th>Name</th>
+        <td>Yash Sharma</td>
+    </tr>
+
+    <tr>
+        <th>Admission Number</th>
+        <td>2026B01010172</td>
+    </tr>
+
+    <tr>
+        <th>Github</th>
+        <td>Codebloomer8696</td>
+    </tr>
+</table>
+
+</body>
+</html>
